@@ -1,120 +1,33 @@
 <!doctype html>
-<!--
-  ╔══════════════════════════════════════════════════════════════════╗
-  ║  ÉCRAN 01 — LE BUREAU                                            ║
-  ║                                                                  ║
-  ║  FOND D'ÉCRAN  →  img/fond/fond.jpg   (voir .wall plus bas)      ║
-  ║  VIGNETTES     →  img/icones/*.jpg    (voir img/icones/LISEZMOI) ║
-  ║                                                                  ║
-  ║  Chaque icône est un <button class="ic"> avec :                  ║
-  ║    style="--x:.. --y:.."   position en % dans le bureau          ║
-  ║    <img> dans .ic__tile    la vignette, si tu l'as               ║
-  ║    --c:#xxx                la couleur de secours, sinon          ║
-  ╚══════════════════════════════════════════════════════════════════╝
--->
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noah Guerbois — Bureau</title>
-<meta name="description" content="Portfolio de Noah Guerbois.">
-<meta name="theme-color" content="#EFEDEA">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<title>nonowarwood</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Everything nonowarwood has made, laid out on a table: apps, sites, games, 3D scenes and edits. Pick one up.">
+<meta name="theme-color" content="#f2f0eb">
+<link rel="icon" href="./favicon.png" sizes="48x48" type="image/png">
+<link rel="icon" href="./favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <script type="module" crossorigin src="./assets/main-CGrfgN4U.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-D1ahNFz8.css">
 </head>
 <body>
-
-<main class="desktop" id="desktop">
-
-  <!-- ── LE FOND D'ÉCRAN ──────────────────────────────────────────
-       Quand tu auras ta photo, décommente la ligne <img> ci-dessous
-       et dépose le fichier dans img/fond/.
-       Le voile blanc et le flou du CSS s'appliquent tout seuls.     -->
-  <div class="wall" aria-hidden="true">
-    <!-- <img src="img/fond/fond.jpg" alt=""> -->
-  </div>
-
-  <!-- ── LES ICÔNES ───────────────────────────────────────────── -->
-  <div class="icons" id="icons">
-
-    <button class="ic" data-url="https://nonowarwood.github.io/odysseus/" style="--x:23%; --y:20%; --s:52px;">
-      <span class="ic__tile"><img src="img/icones/odysseus.svg" alt=""></span><span class="ic__label">Odysseus</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/visualizer.mp3/" style="--x:33%; --y:20%; --s:46px;">
-      <span class="ic__tile"><img src="img/icones/visualizer.mp3.png" alt=""></span><span class="ic__label">Visualizer.mp3</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/cortis-index/" style="--x:59%; --y:17%; --s:40px;">
-      <span class="ic__tile"><img src="img/icones/cortis-index.png" alt=""></span><span class="ic__label">Cortis Index</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/K-Shelf/" style="--x:67%; --y:14%; --s:44px;">
-      <span class="ic__tile"><img src="img/icones/k-shelf.png" alt=""></span><span class="ic__label">K-Shelf</span></button>
-
-    <button class="ic" style="--x:39%; --y:25%; --s:58px; --c:#D8DCD6">
-      <span class="ic__tile"></span><span class="ic__label">Showreel 2025</span></button>
-
-    <button class="ic" style="--x:19%; --y:32%; --s:44px; --c:#C4322A">
-      <span class="ic__tile"></span><span class="ic__label">Affiches</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/carnet-de-dramas/" style="--x:26%; --y:39%; --s:42px;">
-      <span class="ic__tile"><img src="img/icones/carnet-de-dramas.png" alt=""></span><span class="ic__label">Carnet de dramas</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/comebacks/" style="--x:61%; --y:30%; --s:48px;">
-      <span class="ic__tile"><img src="img/icones/comebacks.svg" alt=""></span><span class="ic__label">Comebacks</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/TuneWave/" style="--x:78%; --y:36%; --s:46px;">
-      <span class="ic__tile"><img src="img/icones/tunewave.png" alt=""></span><span class="ic__label">TuneWave</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/Japan-bingo/" style="--x:89%; --y:44%; --s:38px;">
-      <span class="ic__tile"><img src="img/icones/japan-bingo.png" alt=""></span><span class="ic__label">Japan Bingo</span></button>
-
-    <button class="ic" style="--x:40%; --y:39%; --s:50px; --c:#8E3B4E">
-      <span class="ic__tile"></span><span class="ic__label">Logo &amp; charte</span></button>
-
-    <button class="ic" style="--x:48%; --y:41%; --s:44px; --c:#5C6B4A">
-      <span class="ic__tile"></span><span class="ic__label">Vidéos YouTube</span></button>
-
-    <button class="ic" style="--x:56%; --y:40%; --s:52px; --c:#2A2A2E">
-      <span class="ic__tile"></span><span class="ic__label">Montage</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/SPOTlightIFY/" style="--x:72%; --y:48%; --s:42px;">
-      <span class="ic__tile"><img src="img/icones/spotlightify.svg" alt=""></span><span class="ic__label">Spotlightify</span></button>
-
-    <button class="ic" style="--x:30%; --y:52%; --s:46px; --c:#D95F3C">
-      <span class="ic__tile"></span><span class="ic__label">Série Objets</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/links/" style="--x:18%; --y:54%; --s:40px;">
-      <span class="ic__tile"><img src="img/icones/links.png" alt=""></span><span class="ic__label">Links</span></button>
-
-    <button class="ic" style="--x:42%; --y:50%; --s:54px; --c:#9AA8B5">
-      <span class="ic__tile"></span><span class="ic__label">Motion</span></button>
-
-    <button class="ic" data-url="https://nonowarwood.github.io/rpg/" style="--x:82%; --y:55%; --s:44px;">
-      <span class="ic__tile"><img src="img/icones/rpg.png" alt=""></span><span class="ic__label">RPG</span></button>
-
-    <button class="ic" style="--x:54%; --y:65%; --s:44px; --c:#B03A2E">
-      <span class="ic__tile"></span><span class="ic__label">Merch</span></button>
-
-    <button class="ic" style="--x:45%; --y:69%; --s:42px; --c:#6E7A88">
-      <span class="ic__tile"></span><span class="ic__label">Fantasmagorie</span></button>
-  </div>
-
-  <!-- ── LE DOCK ──────────────────────────────────────────────── -->
-  <div class="dock" role="list" aria-label="Logiciels">
-    <span class="dock__i" role="listitem" style="--c:#00005B;--t:#9999FF">Ae</span>
-    <span class="dock__i" role="listitem" style="--c:#00005B;--t:#9999FF">Pr</span>
-    <span class="dock__i" role="listitem" style="--c:#001E36;--t:#31A8FF">Ps</span>
-    <span class="dock__i" role="listitem" style="--c:#330000;--t:#FF9A00">Ai</span>
-    <span class="dock__i" role="listitem" style="--c:#1C1C22;--t:#E6E6E6">C4D</span>
-    <span class="dock__i" role="listitem" style="--c:#1E1E22;--t:#F24E1E">Fg</span>
-    <span class="dock__sep" aria-hidden="true"></span>
-    <a class="dock__i" href="mailto:noahguerbois@gmail.com" style="--c:#2B6CF6;--t:#FFFFFF" aria-label="E-mail"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="19" height="14" rx="2.4"/><path d="m3 7 9 6 9-6"/></svg></a>
-    <a class="dock__i" href="https://github.com/Nonowarwood" style="--c:#24292F;--t:#FFFFFF">GH</a>
-  </div>
-
+<canvas id="scene" aria-hidden="true"></canvas>
+<header>
+  <a href="#" id="home">nonowarwood</a><span>Things made</span><span>2025–2026</span>
+  <nav id="social" aria-label="Elsewhere"></nav>
+</header>
+<main id="page">
+  <div id="stage"></div>
+  <nav id="list" aria-label="Everything on the table"></nav>
+  <footer id="bas"></footer>
 </main>
-
-<script src="js/main.js"></script>
+<section id="sheet" hidden>
+  <div id="slot"></div>
+  <article id="card" aria-live="polite"></article>
+</section>
+<div id="turn" hidden><button id="back">All objects</button><button id="prev">Previous</button><button id="next">Next</button></div>
+<noscript><p class="sans">This table needs JavaScript. Everything on it is also at <a href="https://github.com/Nonowarwood">github.com/Nonowarwood</a>.</p></noscript>
 </body>
 </html>
